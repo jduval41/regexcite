@@ -1,11 +1,17 @@
 Package: regexcite
-Title: What the Package Does (One Line, Title Case)
+Title: splits a string into separate items in a vector list
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    person("Joseph", "Duval", , "jsdamd@yahoo.com", role = c("aut", "cre"))
+Description: This function takes an input string with separate items separated
+            by a character such as space or comma (split character) and separates
+            them into a list of separate strings.
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
+License: MIT + file LICENSE
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Imports: 
+    stringr
+Config/roxygen2/version: 8.0.0
