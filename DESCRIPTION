@@ -15,3 +15,5 @@ Config/testthat/edition: 3
 Imports: 
     stringr
 Config/roxygen2/version: 8.0.0
+URL: https://github.com/jduval41/regexcite
+BugReports: https://github.com/jduval41/regexcite/issues
